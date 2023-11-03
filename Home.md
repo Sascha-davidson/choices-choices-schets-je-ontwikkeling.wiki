@@ -6,8 +6,9 @@ In het spinnenwebdiagram het ik een tekening gemaakt met mijn voorgaan in dlo. D
 ## waar ben ik over een jaar
 Ik zit te overwegen om te doorstropen op CMD. Dit is iets dat mij hanig lijkt om later te hebben (beter diploma en meer gelegenheden om te leren). Ook denk ik dat ik nog niet klaar ben met leren, ik vind leren leuk. 
 
+### tekening
 ![20231103_113804](https://github.com/Sascha-davidson/choices-choices-schets-je-ontwikkeling/assets/112861160/27b34000-bdd9-4cf0-b622-4ba5c5c4f3c2)
-
+### hoe, wat, waar, wanneer, waarom
 ![20231103_113729](https://github.com/Sascha-davidson/choices-choices-schets-je-ontwikkeling/assets/112861160/cad60af1-e5fa-4c76-803e-28e8381978ac)
 
 ## metavore
