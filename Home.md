@@ -12,7 +12,7 @@ Ik zit te overwegen om te doorstropen op CMD. Dit is iets dat mij hanig lijkt om
 ![20231103_113729](https://github.com/Sascha-davidson/choices-choices-schets-je-ontwikkeling/assets/112861160/cad60af1-e5fa-4c76-803e-28e8381978ac)
 
 ## timeline - aanpak met een plan
-Ik heb een timeline gemaakt waar ik goals heb neer gezet die ik wil bereiken en skills die ik nodig heb om mijn. De blauwe stikie notes zijn personelijke leer gelegenheden en de roze zijn dingen die ik wil leren/kunnen om mijn einddoel naar CMD gaan haalbaar te maken.
+Ik heb een timeline gemaakt waar ik goals heb neer gezet die ik wil bereiken en skills die ik nodig heb om mijn coals te berijken. De blauwe stikie notes zijn personelijke leer gelegenheden en de roze zijn dingen die ik wil leren/kunnen om mijn einddoel naar CMD gaan haalbaar te maken.
 
 ![20231103_120301](https://github.com/Sascha-davidson/choices-choices-schets-je-ontwikkeling/assets/112861160/f5441e9f-fa39-4543-80fa-2b2bcc890447)
 
